@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Basics</title>
+</head>
+<body>
+
+  <h1 id="mainTitle">Hello World!</h1>
+  <p class="info">This is a paragraph.</p>
+  <button id="changeBtn">Change Content</button>
+
+  <script>
+    // 1. Select element by ID
+    const title = document.getElementById("mainTitle");
+
+    // 2. Select element by querySelector (CSS selector)
+    const paragraph = document.querySelector(".info");
+
+    // 3. Select button
+    const button = document.getElementById("changeBtn");
+
+    // Add click event to button
+    button.addEventListener("click", function() {
+      // Change inner HTML of the title
+      title.innerHTML = "Title Changed! ";
+
+      // Change inner HTML of the paragraph
+      paragraph.innerHTML = "<b>Paragraph updated with bold text!</b>";
+    });
+  </script>
+</body>
+</html>
